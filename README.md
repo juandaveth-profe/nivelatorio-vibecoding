@@ -17,6 +17,14 @@ Tres sesiones para quienes tienen Claude Pro y quieren ir más allá del chat: a
 | 1 · 29 oct | Desarma una app. Construye la tuya. | Próximamente | [Guía paso a paso](claude/01/) |
 | 2 · 5 nov | Construye como profesional | Próximamente | [Guía paso a paso](claude/02/) |
 
+## Editar videos con IA
+
+Un taller presencial para crear Reels profesionales sin editar a mano: Claude Code edita con **Remotion** y **HyperFrames**, y tú diriges con instrucciones.
+
+| Taller | Tema | Formato | Guía |
+|---|---|---|---|
+| Sábado · fecha por definir | Reels profesionales editados con IA | Presencial, 3 horas, cupo de 10 personas | [Guía paso a paso](videos/01/) |
+
 ▶ **Todos los videos en una lista de YouTube:** [Vibecoding Nivelatorio](https://www.youtube.com/playlist?list=PLfSjHhGSasPg)
 
 ## Cómo usar las guías

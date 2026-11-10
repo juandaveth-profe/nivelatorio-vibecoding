@@ -21,7 +21,7 @@ Cinco fases: **desarmar → guion → grabar → editar → medir**.
 2. [Antes del taller](#antes)
 3. [Los seis resultados de hoy](#resultados)
 4. [Agenda](#agenda)
-5. [Paso 1. Desarma un viral](#paso-1)
+5. [Paso 1. Desarma un Reel efectivo](#paso-1)
 6. [Paso 2. Guion y cinco ganchos](#paso-2)
 7. [Paso 3. Graba con criterio de edición](#paso-3)
 8. [Paso 4. Tu marca](#paso-4)
@@ -40,7 +40,7 @@ computador con la plantilla del taller.
 
 | Tecnología | Para qué la usamos | Costo |
 |---|---|---|
-| Claude (app de escritorio) | Desarmar virales, escribir guion y ganchos, crear tu marca y leer métricas | Plan Pro o Max |
+| Claude (app de escritorio) | Desarmar Reels efectivos, escribir guion y ganchos, crear tu marca y leer métricas | Plan Pro o Max |
 | Claude Code | Hacer toda la edición: cortar, subtitular, componer y renderizar | Incluido en Pro o Max |
 | Remotion | El editor: la edición se escribe como código, así cada subtítulo queda en su fotograma exacto | Gratis para personas y equipos de hasta 3 personas ([licencia](https://www.remotion.dev/docs/license/pricing)) |
 | HyperFrames (HeyGen) | Efectos avanzados: 3D, vidrio líquido, transiciones y anotaciones a mano | Gratis |
@@ -59,10 +59,10 @@ La instalación se hace antes del sábado, así en el taller solo editas.
 
 - [ ] **Plan Pro o Max de Claude** activo y la **app de escritorio de Claude** instalada (Mac o Windows).
 - [ ] **Google Chrome** y **Node.js** (versión LTS) instalados.
-- [ ] **La plantilla del taller** instalada en la sesión virtual de instalación asistida, o llega 45 minutos antes el sábado.
+- [ ] **La plantilla del taller** instalada en la sesión virtual de instalación asistida, o llega 45 minutos antes del taller.
 - [ ] **Un render de prueba** que funcione: es la señal de que todo quedó listo.
 - [ ] **El link de tu sitio web o Instagram**, para crear tu marca.
-- [ ] **El link de un Reel viral** de tu tema que te gustaría imitar.
+- [ ] **El link de un Reel efectivo** de tu tema: uno que la gente ve de inicio a fin.
 - [ ] **El celular cargado** y una forma de pasar videos al computador.
 - [ ] Un computador con **8 GB de RAM** o más y **10 GB libres**.
 
@@ -70,7 +70,7 @@ La instalación se hace antes del sábado, así en el taller solo editas.
 
 ## Los seis resultados de hoy
 
-1. **Resultado 1:** la plantilla de tu tema, sacada de un viral.
+1. **Resultado 1:** la plantilla de tu tema, sacada de un Reel efectivo.
 2. **Resultado 2:** tu guion y cinco ganchos.
 3. **Resultado 3:** tus clips están en el proyecto.
 4. **Resultado 4:** tu Reel en .mp4.
@@ -83,29 +83,30 @@ La instalación se hace antes del sábado, así en el taller solo editas.
 
 | Hora | Bloque |
 |---|---|
-| 0:00 | Demo: del clip crudo al Reel |
-| 0:15 | Paso 1 · Desarmar un viral |
-| 0:40 | Paso 2 · Guion y cinco ganchos |
-| 0:55 | Paso 3 · Grabar en parejas |
-| 1:10 | Pausa · clips al proyecto |
-| 1:20 | Paso 4 · Tu marca |
-| 1:35 | Paso 5 · Primera edición con Claude |
-| 2:20 | Paso 6 · Efectos y cinco versiones |
-| 2:35 | Paso 7 · Publicar y medir |
-| 2:55 | Cierre |
+| 9:00 a. m. | Demo: del clip crudo al Reel |
+| 9:15 a. m. | Paso 1 · Desarmar un Reel efectivo |
+| 9:35 a. m. | Paso 2 · Guion y cinco ganchos |
+| 9:50 a. m. | Paso 3 · Grabar en parejas |
+| 10:05 a. m. | Pausa · clips al proyecto |
+| 10:15 a. m. | Paso 4 · Tu marca |
+| 10:30 a. m. | Paso 5 · Primera edición con Claude |
+| 11:15 a. m. | Paso 6 · Efectos y cinco versiones |
+| 11:30 a. m. | Paso 7 · Publicar y medir |
+| 11:55 a. m. | Cierre |
+| 12:00 m. | Networking (opcional) |
 
 **Regla de todo el taller:** si aparece un error, cópialo completo y pégaselo a Claude con
 "arregla este error". No tocas el código.
 
 <a id="paso-1"></a>
 
-## Paso 1. Desarma un viral
+## Paso 1. Desarma un Reel efectivo
 
-Antes de grabar, entiende por qué un video engancha. Claude no siempre puede abrir links de
+Antes de grabar, entiende por qué un video engancha. Un Reel efectivo es el que la gente ve de inicio a fin: pesa más la retención que el alcance. Claude no siempre puede abrir links de
 Instagram, así que copia el caption y escribe lo que se dice y lo que se ve.
 
 ```
-Te voy a describir un Reel que se hizo viral. Desármalo en: (1) el gancho de los primeros 3 segundos, lo que se dice y lo que se ve; (2) la estructura, segundo a segundo; (3) qué creencia del público rompe; (4) por qué la gente se queda hasta el final. Después conviértelo en una plantilla para hablar de [MI TEMA]. Este es el Reel: [DESCRIPCIÓN O TRANSCRIPCIÓN]
+Te voy a describir un Reel muy efectivo: la gente lo ve de inicio a fin. Desármalo en: (1) el gancho de los primeros 3 segundos, lo que se dice y lo que se ve; (2) la estructura, segundo a segundo; (3) qué creencia del público rompe; (4) por qué la gente se queda hasta el final. Después conviértelo en una plantilla para hablar de [MI TEMA]. Este es el Reel: [DESCRIPCIÓN O TRANSCRIPCIÓN]
 ```
 
 ✅ **Resultado 1:** la plantilla de tu tema.

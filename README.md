@@ -19,11 +19,11 @@ Tres sesiones para quienes tienen Claude Pro y quieren ir más allá del chat: a
 
 ## Editar videos con IA
 
-Un taller presencial para crear Reels profesionales sin editar a mano: Claude Code edita con **Remotion** y **HyperFrames**, y tú diriges con instrucciones.
+Una guía para crear Reels profesionales sin editar a mano: Claude Code edita con **Remotion** y **HyperFrames**, y tú diriges con instrucciones.
 
-| Taller | Tema | Formato | Guía |
-|---|---|---|---|
-| Sábado · fecha por definir | Reels profesionales editados con IA | Presencial, 3 horas, cupo de 10 personas | [Guía paso a paso](videos/01/) |
+| Guía | Tema | Guía y taller |
+|---|---|---|
+| 1 | Reels profesionales editados con IA | [Guía paso a paso](videos/01/) |
 
 ▶ **Todos los videos en una lista de YouTube:** [Vibecoding Nivelatorio](https://www.youtube.com/playlist?list=PLfSjHhGSasPg)
 

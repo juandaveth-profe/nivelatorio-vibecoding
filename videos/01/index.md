@@ -3,11 +3,10 @@ ciclo: videos
 sesion: 1
 titulo: Reels profesionales editados con IA
 serie: Editar videos con IA
-title: "Editar videos con IA · Taller presencial · Reels profesionales editados con IA"
-fecha: PENDIENTE
+title: "Editar videos con IA · Guía 1 · Reels profesionales editados con IA"
 ---
 
-[Inicio](../../) · **Editar videos con IA · Taller presencial**
+[Inicio](../../) · **Editar videos con IA · Guía 1**
 
 # Reels profesionales editados con IA
 
@@ -15,8 +14,6 @@ En tres horas sales con un Reel propio editado por Claude, cinco versiones con g
 una forma de medir cuál funciona. No editas a mano: Claude Code, con **Remotion** y **HyperFrames**,
 corta, subtitula y pone gráficos y efectos. Tú diriges con instrucciones y revisas.
 Cinco fases: **desarmar → guion → grabar → editar → medir**.
-
-> 📍 **Taller presencial** en Medellín · sábado PENDIENTE en la mañana · 3 horas · cupo de 10 personas.
 
 ## Contenido
 
@@ -167,7 +164,7 @@ Claude renderiza cada plano como un clip corto. Califica cada uno:
 
 Luego mándale notas precisas. Revisa en el storyboard y usa las palabras que dijiste, no los segundos:
 
-- Momento exacto: "Cuando digo PRECIO, muestra el número en pantalla completa."
+- Momento exacto: "Cuando digo DATO, muestra la cifra en pantalla completa."
 - Tiempo: "El título aparece tarde y se va muy pronto."
 - Audio y transiciones: "La música está baja" o "la transición es brusca."
 

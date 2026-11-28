@@ -55,7 +55,7 @@ conversando con Claude.
 | Tomas usadas (de 70) | 19 | 16 |
 | Audio | Sin audio: la canción se pone en Instagram | Voz con IA de ElevenLabs |
 | Texto en pantalla | Títulos de cada paso e ingredientes | Títulos, etiquetas y subtítulos palabra por palabra |
-| Marca | Propia: blanco y rojo achiote | Manual de marca de La Sociedad del Fermento |
+| Marca | Propia: blanco y rojo achiote | [Manual de marca de La Sociedad del Fermento](https://lasociedaddelfermento.co/brandbook/) |
 | Tiempo activo con Claude | **1 h 27 min** | **58 min** |
 | Prompts | 23 | 16 |
 
@@ -84,6 +84,7 @@ Con el mismo material salieron también 3 historias para promocionar el taller.
 | **Remotion** | Armar los dos Reels con código |
 | **HyperFrames** | Las 3 historias de Instagram |
 | **ElevenLabs** | La voz del Reel 2 y la revisión de que voz y subtítulos coincidan |
+| **[Brandbook de La Sociedad del Fermento](https://lasociedaddelfermento.co/brandbook/)** | La guía de la marca del Reel 2: colores, tipografías y sello |
 | **Instagram** | Poner la canción del Reel 1 (por derechos de autor, no va dentro del video) |
 
 Se probó una herramienta para sacar referentes de Instagram (Apify) y se quitó: no hizo falta.
@@ -174,7 +175,7 @@ La voz del Reel 2 (61 palabras) cupo en el plan gratuito de ElevenLabs.
 | Guion | Lo escribes con Claude | No hubo: el relato salió de las tomas |
 | Motor del video | HyperFrames | Remotion para los Reels, HyperFrames para las historias |
 | Audio | Tu voz | Voz con IA, sincronizada palabra por palabra |
-| Marca | Una imagen de referencia | Un manual de marca completo |
+| Marca | Una imagen de referencia | Un manual de marca completo: el [brandbook de La Sociedad del Fermento](https://lasociedaddelfermento.co/brandbook/) |
 | Calidad técnica | La que viene por defecto | Color HDR corregido, volumen estándar de redes y subtítulos verificados |
 | Memoria entre sesiones | La conversación | Archivos de notas en la carpeta del proyecto |
 

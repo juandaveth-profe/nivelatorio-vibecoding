@@ -24,6 +24,7 @@ Una guía para editar tus videos sin hacerlo a mano: grabas, Claude edita con **
 | Guía | Tema | Guía y taller |
 |---|---|---|
 | 1 | Edita videos con Claude | [Guía paso a paso](videos/01/) |
+| Caso | Kimchi en casa: dos Reels, tiempos y tokens reales | [Estudio de caso](videos/caso-kimchi/) |
 
 ▶ **Todos los videos en una lista de YouTube:** [Vibecoding Nivelatorio](https://www.youtube.com/playlist?list=PLfSjHhGSasPg)
 

@@ -23,6 +23,8 @@ Si quieres hacer el tuyo, sigue la guía [Edita videos con Claude](../01/).
 4. [Tiempo](#tiempo)
 5. [Tokens](#tokens)
 6. [Aprendizajes](#aprendizajes)
+7. [El taller frente a este caso](#comparacion)
+8. [Lo que viene en la Parte 2](#parte-2)
 
 <a id="partida"></a>
 
@@ -160,6 +162,44 @@ La voz del Reel 2 (61 palabras) cupo en el plan gratuito de ElevenLabs.
    persona. Claude ejecuta.
 8. **No todo vale la pena automatizarlo.** La canción se puso a mano en Instagram, y una herramienta
    que no hacía falta se quitó.
+
+<a id="comparacion"></a>
+
+## El taller frente a este caso
+
+| | El taller ([la guía](../01/)) | Kimchi en casa |
+|---|---|---|
+| Dónde se trabaja | App de escritorio de Claude | Claude Code, en la terminal |
+| Material | Una toma de tu cara, con guion | 70 tomas del proceso, sin guion |
+| Guion | Lo escribes con Claude | No hubo: el relato salió de las tomas |
+| Motor del video | HyperFrames | Remotion para los Reels, HyperFrames para las historias |
+| Audio | Tu voz | Voz con IA, sincronizada palabra por palabra |
+| Marca | Una imagen de referencia | Un manual de marca completo |
+| Calidad técnica | La que viene por defecto | Color HDR corregido, volumen estándar de redes y subtítulos verificados |
+| Memoria entre sesiones | La conversación | Archivos de notas en la carpeta del proyecto |
+
+**La diferencia de fondo:** en el taller grabas y Claude edita un video. En este caso, Claude ayudó a
+dirigir una producción: escogió 19 tomas de 70, sacó dos versiones del mismo material y dejó notas
+para retomar al día siguiente.
+
+<a id="parte-2"></a>
+
+## Lo que viene en la Parte 2
+
+Las herramientas más avanzadas de este caso, para quienes ya hicieron su primer video:
+
+1. **Claude Code en la terminal.** Más control: trabaja sobre carpetas enteras y corre procesos
+   largos.
+2. **Remotion.** Videos hechos con código, para cuando el video necesita lógica: por ejemplo, pasos
+   que se acomodan solos a los tiempos de la voz.
+3. **Voz con IA.** Narración con ElevenLabs y tiempos por palabra para los subtítulos.
+4. **Verificar el resultado.** Transcribir el video terminado y compararlo con el guion: pasar de
+   "creo que está bien" a "coinciden las 61 palabras".
+5. **Tu manual de marca en un archivo.** Claude lo aplica igual en todos tus videos.
+6. **De muchas tomas a una historia.** Revisar material crudo sin guion, escoger y armar el relato.
+7. **Calidad técnica.** El color HDR del iPhone y el volumen que piden las redes.
+8. **Memoria del proyecto.** Un archivo de notas para retomar al otro día sin volver a explicar todo.
+9. **Animaciones sobre la pantalla.** Ilustrar lo que dices mientras sigues hablando.
 
 ---
 

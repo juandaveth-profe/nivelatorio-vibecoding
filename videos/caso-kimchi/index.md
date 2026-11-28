@@ -127,7 +127,7 @@ historias y los ajustes del Reel 1 cupieron en una sola ventana de 5 horas.
 
 La voz del Reel 2 (61 palabras) cupo en el plan gratuito de ElevenLabs.
 
-<details><summary>Los números por pieza</summary>
+<details markdown="1"><summary>Los números por pieza</summary>
 
 | Pieza | Escritos | Leídos por primera vez | Releídos |
 |---|---|---|---|

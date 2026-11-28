@@ -71,11 +71,13 @@ Devuélveme el guion completo consolidado, sin acotaciones, solo el guion.
 ```
 
 **4. Haz que el cierre suene a ti.** El llamado a la acción (lo que le pides a la gente al final)
-funciona mejor si habla de tu ciudad o tu barrio:
+funciona mejor si suena a como tú hablas:
 
 ```
-Cambia el llamado a la acción por algo más local, para [tu ciudad o país].
+Cambia el llamado a la acción por algo que suene más a mí, usa lo que sabes de mí sobre la manera en que me expreso.
 ```
+
+Si Claude todavía no te conoce, pega en el chat un texto o un post tuyo para que aprenda cómo hablas.
 
 **5. Pide cómo grabarlo:**
 
